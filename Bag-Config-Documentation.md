@@ -10,6 +10,8 @@ Some commands have parameters that are multiple strings (such as the bag text co
 **Specific Config Commands and Syntax:**  
 $STARTBAG:\<unlocalized bag name\>:\<bagID\> - This command is used to begin defining a new loot bag.  The unlocalized bag name is the name used internally to determine the shown name.  This will need to be localized in the .lang file or the bag will appear as it's unlocalized name in game, which contains elements that aren't in the parameter.  The bagID is what is used to ensure that the bags stay consistent through saving and loading.  The bagID needs to be distinct and unused, which shouldn't be too difficult as the config is the only place those IDs can be assigned.  If a bag is attempted to be opened before the previous bag is properly closed, all the previous bag information is discarded and an error is thrown.
 
+$BAGCOLOR:<main color>:<secondary color> - This command will set the bag texture to a default two-toned bag instead of a pre-defined one, colorizing the body to the main color and the neck to the secondary color.   This has the benefit of bag customization without the need of resource pack creation.  The colors are RGB colors separated by vertical bars (R|G|B).   The default Worn Out bag shows an example of this command.
+
 $ISSECRET:\<boolean\> - This command is used to indicate if the bag shows up in creative inventory lists.  Does nothing if the general config option ShowSecretBags is enabled.
 
 $BAGTEXTCOLOR:\<Color\> - This command determines the color of the bag text in its name.  It supports all the standard minecraft text formatting (listed later).
