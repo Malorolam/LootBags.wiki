@@ -7,6 +7,7 @@ Standard Bag - A bag that uses the General Lootbag Table.  In the default config
 
 # Note: 
 These tutorials are written with Lootbags 1.10.2-2.3.5 in mind.  The general idea will work for versions past Lootbags 2.0, but `/lootbags_helditemdump` doesn't exist so an alternate method will be needed to obtain the item info.  In 1.7.10, NEI has a dump items feature that can be used to get the mod ID and item name, then `lootbags_pullNBT` can be used to get the NBT data if it exists for the item.  
+`<text>` is used in several places to indicate replaced text, the <> symbols are included in the replacement.
 
 # 1. Blacklisting an item from the general Lootbag table  
 1. Load up the game with at least Lootbags and the mods with the items you want blacklisted installed.  In this example we will use iron ingots.
