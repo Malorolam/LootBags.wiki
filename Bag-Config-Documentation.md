@@ -22,7 +22,9 @@ $BAGTEXTOPENED:\<Color\>:\<Text\> - This command determines the text shown in th
 
 $BAGTEXTSHIFT:\<Color\>:\<Text\> - This command determines the text shown in the tooltip when left shift is pressed.  This command supports multiple uses, each one adds a new line.  Neglecting the color parameter uses the default text color.  Using $DROPCHANCES in the text parameter uses that bag's drop chances instead of a set text.
 
-$CRAFTEDFROM:\<Bag Name\>:\<Integer\> - This command is used to indicate which bag this bag is crafted from.  The bag name is the name used in the bag start command.  Using $NULL will disable crafting into this bag.  The integer is how many of those bags are needed to craft this bag, constrained in the code to be between 1 and 9.
+$CRAFTEDFROM:\<Bag Name\>:\<Integer\> - This command is used to indicate which bag this bag is crafted from.  The bag name is the name used in the bag start command.  Using $NULL will disable crafting into this bag.  The integer is how many of those bags are needed to craft this bag, constrained in the code to be between 1 and 9.  **MC1.11.2 and prior only**
+
+$BAGVALUE:\<Input Value (Integer)\>:\<Output Value (Integer)\> - This command is used to indicate the value of the bag for use in the Bag Storage block.  The Input Value is how many units of bag value a particular bag gives when inserted into the storage block.  The Output Value is how many units of bag value is needed to remove that bag from the storage block.  Either or both of these value may be 0 or negative, in which the associated input/output operation is disabled.  **MC1.12.2 and later only**
 
 $PASSIVESPAWNWEIGHT:\<Integer\> - This is the weight for the bag to spawn from a "passive" mob, i.e. one that implements EntityAnimal or IAnimals.  A value of 0 means this bag cannot spawn from this type of mob.
 
