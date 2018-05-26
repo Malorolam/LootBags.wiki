@@ -58,3 +58,26 @@ $EXCLUDEENTITIES:\<Boolean\> - This command determines if the entity list (if pr
 
 $STARTENTITYLIST - This command begins the entity list subgroup.  It must have a list of entity entries followed by a $ENDENTITYLIST command.  An entity entry is comprised of the command $VISIBLENAME:\<name as it appears in game\> OR $INTERNALNAME:\<name as it appears in the internal registry\>.  For visible name entries, this is used in cases where a specific name is desired, for instance a player name, and will trigger on any entity who is visibly named that name.  For internal name entries, every mob registered in the game has an internal name.  This is usually the same as the entity's English localized name, though it is not guaranteed to be the case for modded mobs.  This command can be skipped, it will be treated as an empty entity list.
 
+**Supported Text Formatting Codes**
+The supported codes that can be used in \<Color\> command parameters are as such:
+$WHITE
+$BLACK
+$DARK_BLUE
+$DARK_GREEN
+$DARK_AQUA
+$DARK_RED
+$DARK_PURPLE
+$GOLD
+$GRAY
+$DARK_GRAY
+$BLUE
+$GREEN
+$AQUA
+$RED
+$LIGHT_PURPLE
+$YELLOW
+$OBFUSCATED
+$BOLD
+$STRIKETHROUGH
+$UNDERLINE
+$ITALIC
